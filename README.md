@@ -26,6 +26,7 @@ Rank	Guesses Required	Gift
 4	> 10 guesses	No Gift
 <img width="474" height="218" alt="image" src="https://github.com/user-attachments/assets/d9f6ceb0-545a-4fea-87b6-d42f11c959b7" />
 <img width="339" height="225" alt="image" src="https://github.com/user-attachments/assets/51a26aa7-5489-4f07-8ea7-b1d2b491993f" />
+
 🛠️ Technologies Used
 
 Python
